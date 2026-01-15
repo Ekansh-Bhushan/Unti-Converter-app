@@ -64,7 +64,7 @@ fun UnitConvert(){
 
     fun Convertor(){
         // ?: elvise operator
-        val inputValueDouble = inputValue.toDoubleOrNull() ?: 0.0
+        val inputValueDouble = inputValue.toDoubleOrNull() ?: 0.00
         val result = (inputValueDouble * iconversionFactor.value * 100.0 / oconversionFactor.value).roundToInt() / 100.00
         outputValue = result.toString()
     }
